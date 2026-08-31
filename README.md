@@ -1,62 +1,51 @@
-## Oie, tudo bem? 😄
+# Olá, sou a Erica Yumi Onoue! 👋
 
-Eu sou Erica Yumi Onoue, mas costumo usar Yumi no dia a dia.
+Mestre em Economia com especialização em Data Analytics (FIAP). Combino rigor estatístico/econométrico com engenharia de dados moderna, visualização estratégica e Machine Learning.
 
-Atualmente, sou estudante da Pós Tech - Pós Graduação em Data Analytics na FIAP e estou em transição de carreira para a área de Dados, trazendo comigo uma sólida formação acadêmica como mestre em Economia pela UEM e um forte interesse em análise de dados, econometria e estatística.
-Tenho experiência como auxiliar administrativo, o que me proporcionou vivência com organização, atenção aos detalhes e resolução de problemas.
-Tenho me dedicado a desenvolver as competências essenciais para atuar como Analista de Dados, com foco em Análise e Manipulação de Dados, Python, SQL, Git, GitHub, além de ferramentas de visualização de dados e Machine Learning.
+Foco na construção de soluções ponta a ponta: desde a arquitetura e processamento em nuvem (AWS/PySpark) e modelagem estatística/preditiva, até a entrega de produtos analíticos interativos (Power BI e Streamlit) voltados à tomada de decisão executiva.
 
-Abaixo, você encontrará um resumo das minhas habilidades e alguns dos projetos que venho desenvolvendo.
+## 🛠️ Tecnologias & Habilidades
 
-## Ferramentas e Tecnologias
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&logo=google-bigquery&logoColor=white)
-![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![VS Code](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=vscode-original&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+- **Linguagens & Manipulação:** Python (Pandas, NumPy), SQL (PostgreSQL, BigQuery, SQLite), PySpark
+- **Machine Learning & Séries Temporais:** Scikit-Learn, XGBoost, Statsmodels, Prophet, SciPy
+- **Engenharia & Cloud:** AWS (S3, Glue, Athena), Arquitetura Medalhão, Git, GitHub
+- **Visualização & BI:** Power BI (DAX, Power Query, Star Schema), Streamlit, Plotly, Seaborn, Matplotlib
 
-## Projetos
-**[Análise Climática e de Qualidade do Ar: Um Estudo com SQL](https://github.com/YumiiOnoue/consultaSQL_clima)**
+## 🚀 Projetos em Destaque
 
-O principal objetivo deste projeto é realizar uma análise descritiva e exploratória de um conjunto de dados de clima e qualidade do ar. A análise visa identificar padrões e tendências nas condições ambientais de 10 cidades brasileiras ao longo de um período de 8 dias, utilizando consultas SQL.
+### 🧠 Machine Learning & Produtos de Dados
 
-**[Teste A/B em jogos de celular](https://github.com/YumiiOnoue/teste_ab_game)**
+* **[Sistema de Alerta Preditivo - Associação Passos Mágicos](https://github.com/YumiiOnoue/predictive_analysis_passos_magicos)**
+  * Esteira preditiva com XGBoost e `StratifiedGroupKFold` para antecipar defasagem escolar, com calibração de corte (Threshold = 0.45, Recall 72,2%) e aplicação interativa com simulador em Streamlit.
 
-O projeto tem como objetivo principal realizar um teste A/B para analisar o impacto da mudança do primeiro "gate" do jogo Cookie Cats (do nível 30 para o nível 40) na métrica de retenção de jogadores.
+* **[Classificação de Risco de Obesidade com XGBoost & Streamlit](https://github.com/YumiiOnoue/ml_obesity_prediction)**
+  * Pipeline preditivo focado em medicina preventiva sem variáveis antropométricas diretas.
+  * Otimização com `GridSearchCV` (XGBoost com AUC ~0.97) e aplicação interativa deployada no Streamlit Cloud com matriz probabilística em tempo real.
 
-**[Painel de Vendas da Cafeteria](https://github.com/YumiiOnoue/Coffee_shop_sales_EDA)**
+* **[Predição de HR Churn & Retenção de Colaboradores](https://github.com/YumiiOnoue/ml_predicao_churn)**
+  * Modelagem preditiva com Random Forest (F1 ~0.98), tratamento de dados desbalanceados com **SMOTE** e testes de hipóteses estatísticos (Teste T / Qui-Quadrado).
 
-Projeto desenvolvido em Power BI com o objetivo de analisar o desempenho de vendas de uma cafeteria durante os seis primeiros meses de 2023. O painel visa facilitar a tomada de decisões estratégicas de forma visual e prática.
+### ☁️ Cloud Data Architecture & Big Data
+* **[Data Lakehouse na AWS: Microdados PNAD COVID-19](https://github.com/YumiiOnoue/cloud_data_analysis_covid)**
+  * Estruturação de arquitetura Medalhão no Amazon S3 com pipelines de ETL em PySpark (AWS Glue) e consultas analíticas no Amazon Athena para inteligência hospitalar e gestão de riscos.
 
-**[Análise Exploratória de um Marketplace](https://github.com/YumiiOnoue/projeto_fome_zero)**
+### 📊 Business Intelligence, Experimentação & Econometria
+* **[Green Tea Analytics: Panorama do Chá Verde no Comex Brasileiro](https://github.com/YumiiOnoue/dashboard_comercio_exterior)**
+  * Modelagem dimensional (Star Schema) e medidas em DAX sobre microdados do Comex Stat, com dashboard interativo focado em pricing, arbitragem e oportunidades de verticalização.
 
-Este projeto visa oferecer ao CEO de um marketplace uma visão estratégica do negócio a partir de uma análise exploratória de dados. Utilizando Python, manipulação de dados e lógica de negócios, foi criado um dashboard interativo com Streamlit, hospedado em nuvem e versionado com GitHub. O painel apresenta métricas essenciais para suporte à tomada de decisão.
+* **[Teste A/B em Mobile Gaming (Cookie Cats)](https://github.com/YumiiOnoue/teste_ab_game)**
+  * Avaliação estatística rigorosa do impacto de retenção de jogadores na alteração de gates de progressão em jogos mobile.
 
-**[Modelo Preditivo usando TensorFlow](https://github.com/YumiiOnoue/modelo_preditiva_tensorflow)**
+* **[Análise Climática e Qualidade do Ar com SQL](https://github.com/YumiiOnoue/consultaSQL_clima)**
+  * Extração e análise exploratória de séries temporais ambientais em 10 cidades brasileiras utilizando SQLite, subqueries e agregações analíticas.
 
-Mini-projeto desenvolvido no curso da Data Science Academy utilizando dados do Censo dos EUA sobre habitações em Boston. Aplicou-se Regressão Linear com TensorFlow para prever o valor médio das casas (MEDV), tendo como variável preditora o número médio de quartos por residência (RM). Os dados foram divididos em 80% para treino e 20% para teste, com análise dos resultados baseada em métricas de erro.
+## 📫 Contatos & Conexões
 
-**[Análise Exploratória IMDb](https://github.com/YumiiOnoue/IMDB_ExploratoryAnalysis)**
-
-Projeto de análise exploratória com foco em dados da base IMDb, utilizando SQLite para consulta e bibliotecas Python como Pandas, Matplotlib e Seaborn para visualização. A análise aborda variáveis como avaliação dos filmes, gêneros e ano de lançamento, buscando identificar padrões e insights relevantes no universo cinematográfico.
-
-## Contatos
-
-Você pode me encontrar nas seguintes redes sociais e no e-mail que vou deixar aqui:
-<div> 
- 
-  <a href="https://instagram.com/yumiionoue" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/ericayumionoue" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  <a href = "mailto:eyumiio@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-
+<div align="left">
+  <a href="https://www.linkedin.com/in/ericayumionoue" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:eyumiio@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
 </div>
